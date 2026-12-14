@@ -1,0 +1,17 @@
+# Tests each NeetCode submission with RepCount's central test workflow.
+name: RepCount tests
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    uses: uzeyr77/RepTest/.github/workflows/test.yml@main
+    permissions:
+      contents: read
+      id-token: write
+    with:
+      # Empty for now: tests run and show a summary, nothing is reported.
+      # Set to RepCount's results endpoint once it exists.
+      results_url: ""
