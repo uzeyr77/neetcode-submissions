@@ -12,6 +12,6 @@ jobs:
       contents: read
       id-token: write
     with:
-      # Empty for now: tests run and show a summary, nothing is reported.
-      # Set to RepCount's results endpoint once it exists.
-      results_url: ""
+      # RepCount's test results endpoint. Each result is sent with the run's
+      # GitHub OIDC token; empty would test without reporting.
+      results_url: "https://rep-count-delta.vercel.app/api/test-results"
