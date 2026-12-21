@@ -1,4 +1,5 @@
 # Tests each NeetCode submission with RepCount's central test workflow.
+# Added by the RepCount GitHub App. Safe to delete: RepCount then stops testing.
 name: RepCount tests
 
 on:
@@ -13,5 +14,5 @@ jobs:
       id-token: write
     with:
       # RepCount's test results endpoint. Each result is sent with the run's
-      # GitHub OIDC token; empty would test without reporting.
+      # GitHub OIDC token, which proves which repo it came from.
       results_url: "https://rep-count-delta.vercel.app/api/test-results"
